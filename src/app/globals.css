@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 33% 97%;
+  --foreground: 216 20% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 216 20% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 216 20% 15%;
+  --primary: 167 77% 27%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 38 92% 56%;
+  --secondary-foreground: 216 20% 15%;
+  --muted: 45 24% 91%;
+  --muted-foreground: 218 11% 42%;
+  --accent: 197 55% 38%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 74% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 38 22% 84%;
+  --input: 38 22% 84%;
+  --ring: 167 77% 27%;
+  --radius: 0.5rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply min-h-screen bg-background text-foreground antialiased;
+  letter-spacing: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+}
